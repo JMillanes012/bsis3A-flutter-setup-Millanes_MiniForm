@@ -1,16 +1,13 @@
-# flutter_miniform2_1
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Feature Name: Mini Form with Preview
+Description: Added a simple Flutter app with a form containing two input fields (Full Name and Message), validation, a submit button, and a preview section that displays the entered data after submission. Includes design elements like icons, colors, and a card for the preview.
+Key Components:
+StatefulWidget for state management.
+Form with TextFormField for inputs.
+Validation to ensure fields are not empty.
+Submit button that triggers preview display.
+Preview shown in a Card with icons and themed colors.
+Design Enhancements:
+Blue theme with Material 3.
+Icons: Assignment in AppBar, Person and Message in fields, Preview in the card.
+Removed AppBar title as per user request.
+Full-width submit button with primary color.
