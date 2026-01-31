@@ -1,5 +1,6 @@
 Feature Name: Mini Form with Preview
-Description: Added a simple Flutter app with a form containing two input fields (Full Name and Message), validation, a submit button, and a preview section that displays the entered data after submission. Includes design elements like icons, colors, and a card for the preview.
+Description: Added a simple Flutter app with a form containing two input fields Jerome Millanes Iloveyou Kristine Cassandra Barcena
+, validation, a submit button, and a preview section that displays the entered data after submission. Includes design elements like icons, colors, and a card for the preview.
 Key Components:
 StatefulWidget for state management.
 Form with TextFormField for inputs.
